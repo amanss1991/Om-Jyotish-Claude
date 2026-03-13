@@ -1,0 +1,125 @@
+.matching-page .person-card {
+  border-top: 3px solid var(--primary);
+}
+
+.matching-page .person-card:last-child {
+  border-top-color: var(--secondary);
+}
+
+.score-card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--primary) calc(var(--percentage) * 1%),
+    rgba(255, 255, 255, 0.1) 0
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.score-circle::before {
+  content: '';
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  background: var(--dark);
+  border-radius: 50%;
+}
+
+.score-value {
+  position: relative;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.score-max {
+  position: relative;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.score-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.score-info p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.5rem;
+}
+
+.score-info .percentage {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.gunas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.guna-item {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.guna-item:last-child {
+  border-bottom: none;
+}
+
+.guna-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.guna-name {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.guna-points {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.guna-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.guna-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.guna-details {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 600px) {
+  .score-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}

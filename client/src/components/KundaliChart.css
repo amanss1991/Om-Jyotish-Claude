@@ -1,0 +1,123 @@
+.kundali-chart {
+  background: var(--card-bg);
+  border-radius: 15px;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.chart-title {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 2px;
+  aspect-ratio: 1;
+  max-width: 400px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.chart-center {
+  position: absolute;
+  top: 25%;
+  left: 25%;
+  width: 50%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 107, 53, 0.1);
+  border: 2px solid var(--primary);
+  z-index: 1;
+}
+
+.center-text {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.center-text span {
+  display: block;
+}
+
+.center-text span:first-child {
+  color: var(--accent);
+  font-size: 0.8rem;
+}
+
+.center-text span:last-child {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.chart-house {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  padding: 0.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80px;
+  position: relative;
+}
+
+.house-number {
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  font-size: 0.7rem;
+  color: var(--accent);
+  opacity: 0.7;
+}
+
+.house-rashi {
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 0.2rem;
+}
+
+.house-planets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  justify-content: center;
+}
+
+.planet {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* Hide center houses visually */
+.house-1 { grid-column: 2; grid-row: 1; }
+.house-2 { grid-column: 3; grid-row: 1; }
+
+@media (max-width: 500px) {
+  .chart-grid {
+    max-width: 300px;
+  }
+
+  .chart-house {
+    min-height: 60px;
+    padding: 0.2rem;
+  }
+
+  .house-rashi {
+    font-size: 0.55rem;
+  }
+
+  .planet {
+    font-size: 0.6rem;
+    padding: 1px 3px;
+  }
+}

@@ -1,0 +1,53 @@
+.kundali-page .results-section {
+  margin-top: 2rem;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item .label {
+  color: var(--accent);
+}
+
+.info-item .value {
+  font-weight: 500;
+}
+
+.planet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.planet-item {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.planet-name {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.planet-rashi {
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.planet-degree {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+}
